@@ -7,8 +7,6 @@
 
 <p align="left"> <a href="https://twitter.com/imbikrammi87751" target="blank"><img src="https://img.shields.io/twitter/follow/imbikrammi87751?logo=twitter&style=for-the-badge" alt="imbikrammi87751" /></a> </p>
 
-- 🔭 I’m currently working on [AlgoPro — AI Assistant](https://algorithm-tool.vercel.app/)
-
 - 🌱 I’m currently learning ****Penetration Testing, Web Application Security, Network Security, Linux, and Red Teaming**, while building hands-on experience through cybersecurity labs, CTF challenges, and development projects.**
 
 - 👨‍💻 All of my projects are available at [https://github.com/SumanMistry306/portfolio](https://github.com/SumanMistry306/portfolio)
